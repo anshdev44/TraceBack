@@ -1,0 +1,17 @@
+{
+  "name": "demo-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "pnpm --filter @traceback/sdk build && node server.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@traceback/sdk": "workspace:*",
+    "express": "^5.3.0"
+  }
+}
